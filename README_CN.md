@@ -28,3 +28,7 @@ python scripts/play.py outputs/themis_rl/policy.onnx
 ## Sim-to-Real
 
 参考 [真机部署说明](docs/real_robot.md)。真机需适配厂商 SDK 和单独审核的机器人配置，不应直接部署未验收仿真策略。
+
+## License
+
+THEMIS Lab 原创软件及文档采用 [MIT 许可证](LICENSE)。第三方代码保留原许可证（见 [vendor/README.md](vendor/README.md)）；机器人资产、动作数据、模型权重及外部 SDK 组件遵循各自权利人的许可条款，本声明不改变这些许可。

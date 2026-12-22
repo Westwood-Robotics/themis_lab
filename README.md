@@ -116,3 +116,7 @@ Only qualified operators with the required physical safety equipment and verifie
 ## Acknowledgements
 
 This project builds on [Isaac Lab](https://github.com/isaac-sim/IsaacLab), [LeggedLab](https://github.com/Roboparty/legged_lab), [RSL-RL](https://github.com/leggedrobotics/rsl_rl) and [MuJoCo](https://github.com/google-deepmind/mujoco). See the individual third-party licenses in `vendor/`. Public redistribution of robot assets, trained policies and retargeted data requires the respective rights holders' approval.
+
+## License
+
+The original THEMIS Lab software and documentation are licensed under the [MIT License](LICENSE). Third-party code retains its original licenses (see [vendor/README.md](vendor/README.md)). Robot assets, motion data, model weights and external SDK components are governed by their respective rights holders' terms and are not relicensed by this notice.
