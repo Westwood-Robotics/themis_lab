@@ -1,0 +1,338 @@
+{
+  "note": "Candidate software convention; real encoder signs, limits and firmware gain equivalence are not verified.",
+  "isaac_joints": [
+    "HEAD_YAW",
+    "HIP_YAW_L",
+    "HIP_YAW_R",
+    "SHOULDER_PITCH_L",
+    "SHOULDER_PITCH_R",
+    "HEAD_PITCH",
+    "HIP_ROLL_L",
+    "HIP_ROLL_R",
+    "SHOULDER_ROLL_L",
+    "SHOULDER_ROLL_R",
+    "HIP_PITCH_L",
+    "HIP_PITCH_R",
+    "SHOULDER_YAW_L",
+    "SHOULDER_YAW_R",
+    "KNEE_PITCH_L",
+    "KNEE_PITCH_R",
+    "ELBOW_PITCH_L",
+    "ELBOW_PITCH_R",
+    "ANKLE_PITCH_L",
+    "ANKLE_PITCH_R",
+    "ELBOW_YAW_L",
+    "ELBOW_YAW_R",
+    "ANKLE_ROLL_L",
+    "ANKLE_ROLL_R",
+    "WRIST_PITCH_L",
+    "WRIST_PITCH_R",
+    "WRIST_YAW_L",
+    "WRIST_YAW_R"
+  ],
+  "chains": {
+    "1": [
+      "HIP_YAW_R",
+      "HIP_ROLL_R",
+      "HIP_PITCH_R",
+      "KNEE_PITCH_R",
+      "ANKLE_PITCH_R",
+      "ANKLE_ROLL_R"
+    ],
+    "-1": [
+      "HIP_YAW_L",
+      "HIP_ROLL_L",
+      "HIP_PITCH_L",
+      "KNEE_PITCH_L",
+      "ANKLE_PITCH_L",
+      "ANKLE_ROLL_L"
+    ],
+    "2": [
+      "SHOULDER_PITCH_R",
+      "SHOULDER_ROLL_R",
+      "SHOULDER_YAW_R",
+      "ELBOW_PITCH_R",
+      "ELBOW_YAW_R",
+      "WRIST_PITCH_R",
+      "WRIST_YAW_R"
+    ],
+    "-2": [
+      "SHOULDER_PITCH_L",
+      "SHOULDER_ROLL_L",
+      "SHOULDER_YAW_L",
+      "ELBOW_PITCH_L",
+      "ELBOW_YAW_L",
+      "WRIST_PITCH_L",
+      "WRIST_YAW_L"
+    ],
+    "0": [
+      "HEAD_YAW",
+      "HEAD_PITCH"
+    ]
+  },
+  "default_q": {
+    "HEAD_YAW": 0.0,
+    "HIP_YAW_L": 0.0,
+    "HIP_YAW_R": 0.0,
+    "SHOULDER_PITCH_L": -0.199498,
+    "SHOULDER_PITCH_R": -0.199498,
+    "HEAD_PITCH": 0.0,
+    "HIP_ROLL_L": 0.0,
+    "HIP_ROLL_R": 0.0,
+    "SHOULDER_ROLL_L": -1.252638,
+    "SHOULDER_ROLL_R": 1.252638,
+    "HIP_PITCH_L": 0.3,
+    "HIP_PITCH_R": 0.3,
+    "SHOULDER_YAW_L": -1.571263,
+    "SHOULDER_YAW_R": 1.571263,
+    "KNEE_PITCH_L": -0.6,
+    "KNEE_PITCH_R": -0.6,
+    "ELBOW_PITCH_L": -0.302745,
+    "ELBOW_PITCH_R": 0.302745,
+    "ANKLE_PITCH_L": 0.34,
+    "ANKLE_PITCH_R": 0.34,
+    "ELBOW_YAW_L": 0.000852,
+    "ELBOW_YAW_R": -0.000852,
+    "ANKLE_ROLL_L": 0.0,
+    "ANKLE_ROLL_R": 0.0,
+    "WRIST_PITCH_L": -0.000625,
+    "WRIST_PITCH_R": 0.000625,
+    "WRIST_YAW_L": 1.5,
+    "WRIST_YAW_R": -1.5
+  },
+  "kp": {
+    "HEAD_YAW": 10.0,
+    "HIP_YAW_L": 30.0,
+    "HIP_YAW_R": 30.0,
+    "SHOULDER_PITCH_L": 15.0,
+    "SHOULDER_PITCH_R": 15.0,
+    "HEAD_PITCH": 10.0,
+    "HIP_ROLL_L": 30.0,
+    "HIP_ROLL_R": 30.0,
+    "SHOULDER_ROLL_L": 15.0,
+    "SHOULDER_ROLL_R": 15.0,
+    "HIP_PITCH_L": 35.0,
+    "HIP_PITCH_R": 35.0,
+    "SHOULDER_YAW_L": 15.0,
+    "SHOULDER_YAW_R": 15.0,
+    "KNEE_PITCH_L": 35.0,
+    "KNEE_PITCH_R": 35.0,
+    "ELBOW_PITCH_L": 15.0,
+    "ELBOW_PITCH_R": 15.0,
+    "ANKLE_PITCH_L": 25.0,
+    "ANKLE_PITCH_R": 25.0,
+    "ELBOW_YAW_L": 15.0,
+    "ELBOW_YAW_R": 15.0,
+    "ANKLE_ROLL_L": 25.0,
+    "ANKLE_ROLL_R": 25.0,
+    "WRIST_PITCH_L": 15.0,
+    "WRIST_PITCH_R": 15.0,
+    "WRIST_YAW_L": 15.0,
+    "WRIST_YAW_R": 15.0
+  },
+  "kd": {
+    "HEAD_YAW": 1.0,
+    "HIP_YAW_L": 5.0,
+    "HIP_YAW_R": 5.0,
+    "SHOULDER_PITCH_L": 2.0,
+    "SHOULDER_PITCH_R": 2.0,
+    "HEAD_PITCH": 1.0,
+    "HIP_ROLL_L": 5.0,
+    "HIP_ROLL_R": 5.0,
+    "SHOULDER_ROLL_L": 2.0,
+    "SHOULDER_ROLL_R": 2.0,
+    "HIP_PITCH_L": 7.0,
+    "HIP_PITCH_R": 7.0,
+    "SHOULDER_YAW_L": 2.0,
+    "SHOULDER_YAW_R": 2.0,
+    "KNEE_PITCH_L": 7.0,
+    "KNEE_PITCH_R": 7.0,
+    "ELBOW_PITCH_L": 2.0,
+    "ELBOW_PITCH_R": 2.0,
+    "ANKLE_PITCH_L": 3.0,
+    "ANKLE_PITCH_R": 3.0,
+    "ELBOW_YAW_L": 2.0,
+    "ELBOW_YAW_R": 2.0,
+    "ANKLE_ROLL_L": 3.0,
+    "ANKLE_ROLL_R": 3.0,
+    "WRIST_PITCH_L": 2.0,
+    "WRIST_PITCH_R": 2.0,
+    "WRIST_YAW_L": 2.0,
+    "WRIST_YAW_R": 2.0
+  },
+  "lower": {
+    "HEAD_YAW": -1.599999886,
+    "HIP_YAW_L": -1.39999995,
+    "HIP_YAW_R": -1.39999995,
+    "SHOULDER_PITCH_L": -3.141599844,
+    "SHOULDER_PITCH_R": -3.141599844,
+    "HEAD_PITCH": -1.599999886,
+    "HIP_ROLL_L": -1.39999995,
+    "HIP_ROLL_R": -1.39999995,
+    "SHOULDER_ROLL_L": -1.599999886,
+    "SHOULDER_ROLL_R": -1.599999886,
+    "HIP_PITCH_L": -1.39999995,
+    "HIP_PITCH_R": -1.39999995,
+    "SHOULDER_YAW_L": -3.141599844,
+    "SHOULDER_YAW_R": -3.141599844,
+    "KNEE_PITCH_L": -2.400000028,
+    "KNEE_PITCH_R": -2.400000028,
+    "ELBOW_PITCH_L": -3.141599844,
+    "ELBOW_PITCH_R": -3.141599844,
+    "ANKLE_PITCH_L": -0.9999999451,
+    "ANKLE_PITCH_R": -0.9999999451,
+    "ELBOW_YAW_L": -3.141599844,
+    "ELBOW_YAW_R": -3.141599844,
+    "ANKLE_ROLL_L": -0.3000000035,
+    "ANKLE_ROLL_R": -0.3000000035,
+    "WRIST_PITCH_L": -3.141599844,
+    "WRIST_PITCH_R": -3.141599844,
+    "WRIST_YAW_L": -3.141599844,
+    "WRIST_YAW_R": -3.141599844
+  },
+  "upper": {
+    "HEAD_YAW": 1.599999886,
+    "HIP_YAW_L": 1.39999995,
+    "HIP_YAW_R": 1.39999995,
+    "SHOULDER_PITCH_L": 3.141599844,
+    "SHOULDER_PITCH_R": 3.141599844,
+    "HEAD_PITCH": 1.599999886,
+    "HIP_ROLL_L": 1.39999995,
+    "HIP_ROLL_R": 1.39999995,
+    "SHOULDER_ROLL_L": 1.599999886,
+    "SHOULDER_ROLL_R": 1.599999886,
+    "HIP_PITCH_L": 1.39999995,
+    "HIP_PITCH_R": 1.39999995,
+    "SHOULDER_YAW_L": 3.141599844,
+    "SHOULDER_YAW_R": 3.141599844,
+    "KNEE_PITCH_L": -0.09999999284,
+    "KNEE_PITCH_R": -0.09999999284,
+    "ELBOW_PITCH_L": 3.141599844,
+    "ELBOW_PITCH_R": 3.141599844,
+    "ANKLE_PITCH_L": 1.499999918,
+    "ANKLE_PITCH_R": 1.499999918,
+    "ELBOW_YAW_L": 3.141599844,
+    "ELBOW_YAW_R": 3.141599844,
+    "ANKLE_ROLL_L": 0.3000000035,
+    "ANKLE_ROLL_R": 0.3000000035,
+    "WRIST_PITCH_L": 3.141599844,
+    "WRIST_PITCH_R": 3.141599844,
+    "WRIST_YAW_L": 3.141599844,
+    "WRIST_YAW_R": 3.141599844
+  },
+  "action_scale": 0.5,
+  "policy_dt": 0.02,
+  "history": 5,
+  "command_low": [
+    -0.4,
+    -0.4,
+    -0.6
+  ],
+  "command_high": [
+    0.8,
+    0.4,
+    0.6
+  ],
+  "min_command": [
+    0.1,
+    0.1,
+    0.15
+  ],
+  "accel_limits": [
+    0.8,
+    0.6,
+    1.2
+  ],
+  "controller": {
+    "policy": "policies/stage2_v31_14999/policy.onnx",
+    "control": "keyboard",
+    "kp_scale": 1.0,
+    "ankle_kp_scale": 1.0,
+    "max_command": [
+      0.1,
+      0.1,
+      0.15
+    ],
+    "remote_axes": [
+      "LY",
+      "LX",
+      "RX"
+    ],
+    "remote_signs": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "remote_buttons": false,
+    "buttons": {
+      "stand": "Y",
+      "walk": "X",
+      "hold": "B"
+    },
+    "ramp_time": 3.0,
+    "max_tilt": 40.0,
+    "scope_targets": [
+      "127.0.0.1"
+    ],
+    "log_dir": "~/themis_rl_v31_logs"
+  },
+  "arm_walk_limits_note": "WALK-only arm target limits: v3.1 MuJoCo arm target range (gains train/A, pushes 0-1.0 m/s, left/right mirrored union) widened by 0.5 rad; 0.2 rad lowered 1.2 m/s push survival (6/6 vs 4/6 falls), 0.5 rad matched no-limit exactly. Not applied in RAMP/STAND/HOLD (vendor init wrist yaw is +-1.5).",
+  "arm_walk_limits": {
+    "SHOULDER_PITCH_L": [
+      -1.3,
+      1.28
+    ],
+    "SHOULDER_PITCH_R": [
+      -1.3,
+      1.28
+    ],
+    "SHOULDER_ROLL_L": [
+      -2.1,
+      -0.04
+    ],
+    "SHOULDER_ROLL_R": [
+      0.04,
+      2.1
+    ],
+    "SHOULDER_YAW_L": [
+      -2.39,
+      -0.52
+    ],
+    "SHOULDER_YAW_R": [
+      0.52,
+      2.39
+    ],
+    "ELBOW_PITCH_L": [
+      -1.95,
+      0.0
+    ],
+    "ELBOW_PITCH_R": [
+      0.0,
+      1.95
+    ],
+    "ELBOW_YAW_L": [
+      -0.89,
+      0.55
+    ],
+    "ELBOW_YAW_R": [
+      -0.55,
+      0.89
+    ],
+    "WRIST_PITCH_L": [
+      -1.06,
+      1.3
+    ],
+    "WRIST_PITCH_R": [
+      -1.06,
+      1.3
+    ],
+    "WRIST_YAW_L": [
+      -0.9,
+      0.61
+    ],
+    "WRIST_YAW_R": [
+      -0.61,
+      0.9
+    ]
+  }
+}

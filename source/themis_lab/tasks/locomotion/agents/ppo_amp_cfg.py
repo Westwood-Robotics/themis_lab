@@ -1,0 +1,76 @@
+"""Shared PPO/AMP defaults. Each robot can override its own copy."""
+
+
+def get_agent_cfg() -> dict:
+    return {
+        "class_name": "AMPRunner",
+        "seed": 42,
+        "device": "cuda:0",
+        "num_steps_per_env": 24,
+        "max_iterations": 10000,
+        "save_interval": 50,
+        "obs_groups": {
+            "policy": ["policy"],
+            "critic": ["critic"],
+            "discriminator": ["disc"],
+            "discriminator_demonstration": ["disc_demo"],
+        },
+        "empirical_normalization": None,
+        "clip_actions": None,
+        "experiment_name": "locomotion",
+        "run_name": "",
+        "logger": "tensorboard",
+        "neptune_project": "isaaclab",
+        "wandb_project": "isaaclab",
+        "resume": False,
+        "load_run": "",
+        "load_checkpoint": "",
+        "policy": {
+            "class_name": "ActorCritic",
+            "init_noise_std": 1.0,
+            "noise_std_type": "scalar",
+            "state_dependent_std": False,
+            "actor_obs_normalization": False,
+            "critic_obs_normalization": False,
+            "actor_hidden_dims": [512, 256, 128],
+            "critic_hidden_dims": [512, 256, 128],
+            "activation": "elu",
+        },
+        "algorithm": {
+            "class_name": "PPOAMP",
+            "num_learning_epochs": 5,
+            "num_mini_batches": 4,
+            "learning_rate": 1e-4,
+            "schedule": "adaptive",
+            "desired_kl": 0.01,
+            "clip_param": 0.2,
+            "gamma": 0.99,
+            "lam": 0.95,
+            "entropy_coef": 0.005,
+            "value_loss_coef": 1.0,
+            "use_clipped_value_loss": True,
+            "max_grad_norm": 1.0,
+            "normalize_advantage_per_mini_batch": False,
+            "rnd_cfg": None,
+            # A robot with verified joint/observation mirror maps can enable symmetry.
+            "symmetry_cfg": None,
+            "amp_cfg": {
+                # Count PPO minibatches between discriminator optimizer steps.
+                # For 5 epochs x 4 batches: 5 -> 4 steps, 10 -> 2, 20 -> 1.
+                "disc_update_interval": 5,
+                "disc_learning_rate": 1e-5,
+                "disc_obs_buffer_size": 100,
+                "grad_penalty_scale": 40.0,
+                "disc_trunk_weight_decay": 1e-4,
+                "disc_linear_weight_decay": 0.1,
+                "disc_max_grad_norm": 1.0,
+                "loss_type": "LSGAN",
+                "amp_discriminator": {
+                    "hidden_dims": [1024, 512],
+                    "activation": "elu",
+                    "style_reward_scale": 2.0,
+                    "task_style_lerp": 0.6,
+                },
+            },
+        },
+    }

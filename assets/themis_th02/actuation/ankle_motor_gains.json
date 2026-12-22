@@ -1,0 +1,9 @@
+{
+  "ankle_current_gain": {
+    "kp_A_per_rad": 20.0,
+    "kd_A_per_rad_s": 2.5,
+    "Kt_Nm_per_A": 1.206,
+    "current_limit_A": 30.0,
+    "assumption": "Nominal motor-current PD and torque constant; effective hardware gains must be verified separately."
+  }
+}

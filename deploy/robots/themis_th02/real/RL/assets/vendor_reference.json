@@ -1,0 +1,16 @@
+{
+  "Startup/memory_manager.py": "ff6a888d99a95b110a59f8fe5ce4eb149103c639d18e9ec12aeded496e181ced",
+  "Startup/run_bear.py": "f3f72b512829673f30b56e1321e0f257552df7693d93f0028be05cdf34aa0686",
+  "Startup/run_sense.py": "88ccd7591c0bb97ea266bdedadfdf41c7e2ad7375a8474763f8b8c7d300d7e94",
+  "Play/Others/wbc.py": "0494d31989151f513b9b82a99b233a9ec901de6efa21be8eb973da1c9df5c8d9",
+  "Play/Others/initialize_from_chair.py": "39abd13ae4a4e2b8d0c8adf63af4f6ebdf000edd8c02bcd35f84024ca2d374eb",
+  "Play/bootup.sh": "8c7cf73883b6c2636229c4c7a30e83e3897e8811796ed5afb0d09fbc8b2a61b5",
+  "Play/bootup_gamepad.sh": "e9a85a101514af158f6fdde64e4f67ac96a3653ca10b312fc41358288ff7f554",
+  "Play/config.py": "d7f2f047211509cbcb36ae5df53676c4e88991d4fed06e55f30f29020856c0e1",
+  "Setting/Macros/model_macros.py": "b31b4df7b6364196b7afa803bf63e8c1123d05108d6226d8843939185b313ef9",
+  "Setting/Macros/bear_macros.py": "063bf13e66954f86fb9abfacde2260afc00aa13b235c9c3c15d241b4640c2fe2",
+  "Startup/ankle_trace.py": "7739cf4eca35d4adc230e2026ab595b8eb10b44807011f7bec687dfa577ec20f",
+  "Startup/motor_wire.py": "e5d5b3cc4a4dbdfd47decc3741e7cbd9602833e269baa8c1a264970b2321bc37",
+  "Library/BEAR_ACTUATOR/Packet.py": "78cf894cf09cb5c1ea71c011d11ed70938c22fe53b960e9ccd9668279723707a",
+  "Startup/calibration_log.py": "0dd981152b7c3665bbb31cfd75e5eba5a038938d0c6350795f4865fb3789b793"
+}

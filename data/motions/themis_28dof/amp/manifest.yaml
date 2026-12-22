@@ -1,0 +1,71 @@
+# Sampling weights for retargeted THEMIS motion clips.
+clips:
+  static_factory_pose:
+    weight: 0.14
+    source: synthetic
+  cmu_07_04:
+    weight: 0.020833333333333332
+    source: cmu
+  cmu_16_15:
+    weight: 0.020833333333333332
+    source: cmu
+  cmu_16_17:
+    weight: 0.020833333333333332
+    source: cmu
+  cmu_16_19:
+    weight: 0.020833333333333332
+    source: cmu
+  cmu_16_33:
+    weight: 0.020833333333333332
+    source: cmu
+  cmu_16_34:
+    weight: 0.020833333333333332
+    source: cmu
+  walk1_subject1_195_375:
+    weight: 0.0625
+    source: lafan1
+  walk1_subject1_990_1170:
+    weight: 0.020833333333333332
+    source: lafan1
+  walk1_subject1_3540_3720:
+    weight: 0.0625
+    source: lafan1
+  walk1_subject1_6060_6240:
+    weight: 0.020833333333333332
+    source: lafan1
+  walk1_subject2_1395_1500:
+    weight: 0.0625
+    source: lafan1
+  walk1_subject5_7260_7440:
+    weight: 0.0625
+    source: lafan1
+  walk2_subject1_2550_2730:
+    weight: 0.020833333333333332
+    source: lafan1
+  walk2_subject4_2730_2910:
+    weight: 0.020833333333333332
+    source: lafan1
+  walk3_subject4_390_570:
+    weight: 0.020833333333333332
+    source: lafan1
+  walk3_subject4_1380_1560:
+    weight: 0.020833333333333332
+    source: lafan1
+  cmu_113_18_144_624:
+    weight: 0.04
+    source: cmu
+  cmu_136_25_148_632:
+    weight: 0.049999999999999996
+    source: cmu
+  walk1_subject1_1275_1375:
+    weight: 0.049999999999999996
+    source: lafan1
+  walk3_subject4_1815_1935:
+    weight: 0.049999999999999996
+    source: lafan1
+  cmu_69_18_648_1008:
+    weight: 0.025
+    source: cmu
+  cmu_69_19_168_528:
+    weight: 0.025
+    source: cmu

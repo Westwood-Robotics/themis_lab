@@ -1,0 +1,160 @@
+{
+  "version": "contact_v2",
+  "joint_angles_rad": {
+    "HEAD_YAW": 0.0,
+    "HEAD_PITCH": 0.0,
+    "HIP_YAW_L": 0.0,
+    "HIP_ROLL_L": 0.0,
+    "HIP_PITCH_L": 0.3,
+    "KNEE_PITCH_L": -0.6,
+    "ANKLE_PITCH_L": 0.34,
+    "ANKLE_ROLL_L": 0.0,
+    "HIP_YAW_R": 0.0,
+    "HIP_ROLL_R": 0.0,
+    "HIP_PITCH_R": 0.3,
+    "KNEE_PITCH_R": -0.6,
+    "ANKLE_PITCH_R": 0.34,
+    "ANKLE_ROLL_R": 0.0,
+    "SHOULDER_PITCH_L": -0.1,
+    "SHOULDER_ROLL_L": -1.45,
+    "SHOULDER_YAW_L": -1.57,
+    "ELBOW_PITCH_L": -0.4,
+    "ELBOW_YAW_L": 0.0,
+    "WRIST_PITCH_L": 0.0,
+    "WRIST_YAW_L": 0.0,
+    "SHOULDER_PITCH_R": -0.1,
+    "SHOULDER_ROLL_R": 1.45,
+    "SHOULDER_YAW_R": 1.57,
+    "ELBOW_PITCH_R": 0.4,
+    "ELBOW_YAW_R": 0.0,
+    "WRIST_PITCH_R": 0.0,
+    "WRIST_YAW_R": 0.0
+  },
+  "root_pos_m": [
+    0.0,
+    0.0,
+    1.1578524679852569
+  ],
+  "root_quat_wxyz": [
+    0.9998000086946368,
+    0.0,
+    0.01999856530364397,
+    0.0
+  ],
+  "sole_normal_b": [
+    [
+      -1.0000000000000007,
+      1.6777458180509672e-09,
+      8.44209673033184e-11
+    ],
+    [
+      -1.0000000000000007,
+      3.520804545319585e-09,
+      -5.926515620830851e-10
+    ]
+  ],
+  "sole_forward_b": [
+    [
+      -2.0273551953886672e-07,
+      -7.934689185406278e-11,
+      0.9999999999999801
+    ],
+    [
+      -2.0273551953886672e-07,
+      -7.934689185406278e-11,
+      0.9999999999999801
+    ]
+  ],
+  "sole_tilt_deg": [
+    0.0,
+    0.0
+  ],
+  "width_m": 0.18299999833999875,
+  "stiffness": {
+    "HEAD_YAW": 20.0,
+    "HEAD_PITCH": 20.0,
+    "HIP_YAW_L": 90.0,
+    "HIP_ROLL_L": 90.0,
+    "HIP_PITCH_L": 90.0,
+    "KNEE_PITCH_L": 90.0,
+    "ANKLE_PITCH_L": 21.0,
+    "ANKLE_ROLL_L": 21.0,
+    "HIP_YAW_R": 90.0,
+    "HIP_ROLL_R": 90.0,
+    "HIP_PITCH_R": 90.0,
+    "KNEE_PITCH_R": 90.0,
+    "ANKLE_PITCH_R": 21.0,
+    "ANKLE_ROLL_R": 21.0,
+    "SHOULDER_PITCH_L": 30.0,
+    "SHOULDER_ROLL_L": 21.0,
+    "SHOULDER_YAW_L": 20.0,
+    "ELBOW_PITCH_L": 21.0,
+    "ELBOW_YAW_L": 20.0,
+    "WRIST_PITCH_L": 20.0,
+    "WRIST_YAW_L": 20.0,
+    "SHOULDER_PITCH_R": 30.0,
+    "SHOULDER_ROLL_R": 21.0,
+    "SHOULDER_YAW_R": 20.0,
+    "ELBOW_PITCH_R": 21.0,
+    "ELBOW_YAW_R": 20.0,
+    "WRIST_PITCH_R": 20.0,
+    "WRIST_YAW_R": 20.0
+  },
+  "damping": {
+    "HEAD_YAW": 1.0,
+    "HEAD_PITCH": 1.0,
+    "HIP_YAW_L": 2.0,
+    "HIP_ROLL_L": 2.0,
+    "HIP_PITCH_L": 2.0,
+    "KNEE_PITCH_L": 2.0,
+    "ANKLE_PITCH_L": 0.7,
+    "ANKLE_ROLL_L": 0.7,
+    "HIP_YAW_R": 2.0,
+    "HIP_ROLL_R": 2.0,
+    "HIP_PITCH_R": 2.0,
+    "KNEE_PITCH_R": 2.0,
+    "ANKLE_PITCH_R": 0.7,
+    "ANKLE_ROLL_R": 0.7,
+    "SHOULDER_PITCH_L": 1.0,
+    "SHOULDER_ROLL_L": 1.0,
+    "SHOULDER_YAW_L": 1.0,
+    "ELBOW_PITCH_L": 1.0,
+    "ELBOW_YAW_L": 1.0,
+    "WRIST_PITCH_L": 1.0,
+    "WRIST_YAW_L": 1.0,
+    "SHOULDER_PITCH_R": 1.0,
+    "SHOULDER_ROLL_R": 1.0,
+    "SHOULDER_YAW_R": 1.0,
+    "ELBOW_PITCH_R": 1.0,
+    "ELBOW_YAW_R": 1.0,
+    "WRIST_PITCH_R": 1.0,
+    "WRIST_YAW_R": 1.0
+  },
+  "geometry_passed": true,
+  "com_projection_xy_m": [
+    -0.08198324465932287,
+    0.00011972244736897494
+  ],
+  "support_xy_bounds_m": [
+    [
+      -0.2052563836515141,
+      -0.14157272476808014
+    ],
+    [
+      0.04246275789731585,
+      0.14152961029105235
+    ]
+  ],
+  "hold_test": {
+    "duration_s": 8,
+    "minimum_root_height_m": 0.02328959491784152,
+    "final_root_height_m": 0.043947779480750834,
+    "maximum_base_tilt_deg": 93.73275431473935,
+    "final_sole_tilt_deg": [
+      91.24133691021574,
+      91.22877894491243
+    ],
+    "passed": false
+  },
+  "validation_scope": "MuJoCo free-base PD without gravity compensation; Isaac check pending"
+}

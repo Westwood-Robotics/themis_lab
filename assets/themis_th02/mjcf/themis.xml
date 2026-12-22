@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="THEMIS_TH02_A7_USD">
+  <compiler angle="radian" meshdir="meshes" autolimits="true" />
+  <option timestep="0.005" gravity="0 0 -9.81" />
+  <asset>
+    <mesh name="TH02_A7_BASE_LINK_visuals_BASE_LINK_mesh" file="TH02_A7_BASE_LINK_visuals_BASE_LINK_mesh.obj" />
+    <mesh name="TH02_A7_BASE_LINK_collisions_BASE_LINK_mesh" file="TH02_A7_BASE_LINK_collisions_BASE_LINK_mesh.obj" />
+    <mesh name="TH02_A7_NECK_visuals_NECK_mesh" file="TH02_A7_NECK_visuals_NECK_mesh.obj" />
+    <mesh name="TH02_A7_NECK_collisions_NECK_mesh" file="TH02_A7_NECK_collisions_NECK_mesh.obj" />
+    <mesh name="TH02_A7_HEAD_visuals_HEAD_mesh" file="TH02_A7_HEAD_visuals_HEAD_mesh.obj" />
+    <mesh name="TH02_A7_HEAD_collisions_HEAD_mesh" file="TH02_A7_HEAD_collisions_HEAD_mesh.obj" />
+    <mesh name="TH02_A7_HIP_L_visuals_HIP_L_mesh" file="TH02_A7_HIP_L_visuals_HIP_L_mesh.obj" />
+    <mesh name="TH02_A7_HIP_L_collisions_HIP_L_mesh" file="TH02_A7_HIP_L_collisions_HIP_L_mesh.obj" />
+    <mesh name="TH02_A7_HIP_ABAD_L_visuals_HIP_ABAD_L_mesh" file="TH02_A7_HIP_ABAD_L_visuals_HIP_ABAD_L_mesh.obj" />
+    <mesh name="TH02_A7_HIP_ABAD_L_collisions_HIP_ABAD_L_mesh" file="TH02_A7_HIP_ABAD_L_collisions_HIP_ABAD_L_mesh.obj" />
+    <mesh name="TH02_A7_FEMUR_L_visuals_FEMUR_L_mesh" file="TH02_A7_FEMUR_L_visuals_FEMUR_L_mesh.obj" />
+    <mesh name="TH02_A7_FEMUR_L_collisions_FEMUR_L_mesh" file="TH02_A7_FEMUR_L_collisions_FEMUR_L_mesh.obj" />
+    <mesh name="TH02_A7_TIBIA_L_visuals_TIBIA_L_mesh" file="TH02_A7_TIBIA_L_visuals_TIBIA_L_mesh.obj" />
+    <mesh name="TH02_A7_TIBIA_L_collisions_TIBIA_L_mesh" file="TH02_A7_TIBIA_L_collisions_TIBIA_L_mesh.obj" />
+    <mesh name="TH02_A7_ANKLE_L_visuals_ANKLE_L_mesh" file="TH02_A7_ANKLE_L_visuals_ANKLE_L_mesh.obj" />
+    <mesh name="TH02_A7_ANKLE_L_collisions_ANKLE_L_mesh" file="TH02_A7_ANKLE_L_collisions_ANKLE_L_mesh.obj" />
+    <mesh name="TH02_A7_FOOT_L_visuals_FOOT_L_mesh" file="TH02_A7_FOOT_L_visuals_FOOT_L_mesh.obj" />
+    <mesh name="TH02_A7_FOOT_L_collisions_FOOT_L_mesh" file="TH02_A7_FOOT_L_collisions_FOOT_L_mesh.obj" />
+    <mesh name="TH02_A7_HIP_R_visuals_HIP_R_mesh" file="TH02_A7_HIP_R_visuals_HIP_R_mesh.obj" />
+    <mesh name="TH02_A7_HIP_R_collisions_HIP_R_mesh" file="TH02_A7_HIP_R_collisions_HIP_R_mesh.obj" />
+    <mesh name="TH02_A7_HIP_ABAD_R_visuals_HIP_ABAD_R_mesh" file="TH02_A7_HIP_ABAD_R_visuals_HIP_ABAD_R_mesh.obj" />
+    <mesh name="TH02_A7_HIP_ABAD_R_collisions_HIP_ABAD_R_mesh" file="TH02_A7_HIP_ABAD_R_collisions_HIP_ABAD_R_mesh.obj" />
+    <mesh name="TH02_A7_FEMUR_R_visuals_FEMUR_R_mesh" file="TH02_A7_FEMUR_R_visuals_FEMUR_R_mesh.obj" />
+    <mesh name="TH02_A7_FEMUR_R_collisions_FEMUR_R_mesh" file="TH02_A7_FEMUR_R_collisions_FEMUR_R_mesh.obj" />
+    <mesh name="TH02_A7_TIBIA_R_visuals_TIBIA_R_mesh" file="TH02_A7_TIBIA_R_visuals_TIBIA_R_mesh.obj" />
+    <mesh name="TH02_A7_TIBIA_R_collisions_TIBIA_R_mesh" file="TH02_A7_TIBIA_R_collisions_TIBIA_R_mesh.obj" />
+    <mesh name="TH02_A7_ANKLE_R_visuals_ANKLE_R_mesh" file="TH02_A7_ANKLE_R_visuals_ANKLE_R_mesh.obj" />
+    <mesh name="TH02_A7_ANKLE_R_collisions_ANKLE_R_mesh" file="TH02_A7_ANKLE_R_collisions_ANKLE_R_mesh.obj" />
+    <mesh name="TH02_A7_FOOT_R_visuals_FOOT_R_mesh" file="TH02_A7_FOOT_R_visuals_FOOT_R_mesh.obj" />
+    <mesh name="TH02_A7_FOOT_R_collisions_FOOT_R_mesh" file="TH02_A7_FOOT_R_collisions_FOOT_R_mesh.obj" />
+    <mesh name="TH02_A7_UPPERSHOULDER_L_visuals_UPPERSHOULDER_L_mesh" file="TH02_A7_UPPERSHOULDER_L_visuals_UPPERSHOULDER_L_mesh.obj" />
+    <mesh name="TH02_A7_UPPERSHOULDER_L_collisions_UPPERSHOULDER_L_mesh" file="TH02_A7_UPPERSHOULDER_L_collisions_UPPERSHOULDER_L_mesh.obj" />
+    <mesh name="TH02_A7_LOWERSHOULDER_L_visuals_LOWERSHOULDER_L_mesh" file="TH02_A7_LOWERSHOULDER_L_visuals_LOWERSHOULDER_L_mesh.obj" />
+    <mesh name="TH02_A7_LOWERSHOULDER_L_collisions_LOWERSHOULDER_L_mesh" file="TH02_A7_LOWERSHOULDER_L_collisions_LOWERSHOULDER_L_mesh.obj" />
+    <mesh name="TH02_A7_UPPERARM_L_visuals_UPPERARM_L_mesh" file="TH02_A7_UPPERARM_L_visuals_UPPERARM_L_mesh.obj" />
+    <mesh name="TH02_A7_UPPERARM_L_collisions_UPPERARM_L_mesh" file="TH02_A7_UPPERARM_L_collisions_UPPERARM_L_mesh.obj" />
+    <mesh name="TH02_A7_ELBOW_L_visuals_ELBOW_L_mesh" file="TH02_A7_ELBOW_L_visuals_ELBOW_L_mesh.obj" />
+    <mesh name="TH02_A7_ELBOW_L_collisions_ELBOW_L_mesh" file="TH02_A7_ELBOW_L_collisions_ELBOW_L_mesh.obj" />
+    <mesh name="TH02_A7_FOREARM_L_visuals_FOREARM_L_mesh" file="TH02_A7_FOREARM_L_visuals_FOREARM_L_mesh.obj" />
+    <mesh name="TH02_A7_FOREARM_L_collisions_FOREARM_L_mesh" file="TH02_A7_FOREARM_L_collisions_FOREARM_L_mesh.obj" />
+    <mesh name="TH02_A7_UPPERWRIST_L_visuals_UPPERWRIST_L_mesh" file="TH02_A7_UPPERWRIST_L_visuals_UPPERWRIST_L_mesh.obj" />
+    <mesh name="TH02_A7_UPPERWRIST_L_collisions_UPPERWRIST_L_mesh" file="TH02_A7_UPPERWRIST_L_collisions_UPPERWRIST_L_mesh.obj" />
+    <mesh name="TH02_A7_LOWERWRIST_L_visuals_LOWERWRIST_L_mesh" file="TH02_A7_LOWERWRIST_L_visuals_LOWERWRIST_L_mesh.obj" />
+    <mesh name="TH02_A7_LOWERWRIST_L_collisions_LOWERWRIST_L_mesh" file="TH02_A7_LOWERWRIST_L_collisions_LOWERWRIST_L_mesh.obj" />
+    <mesh name="TH02_A7_UPPERSHOULDER_R_visuals_UPPERSHOULDER_R_mesh" file="TH02_A7_UPPERSHOULDER_R_visuals_UPPERSHOULDER_R_mesh.obj" />
+    <mesh name="TH02_A7_UPPERSHOULDER_R_collisions_UPPERSHOULDER_R_mesh" file="TH02_A7_UPPERSHOULDER_R_collisions_UPPERSHOULDER_R_mesh.obj" />
+    <mesh name="TH02_A7_LOWERSHOULDER_R_visuals_LOWERSHOULDER_R_mesh" file="TH02_A7_LOWERSHOULDER_R_visuals_LOWERSHOULDER_R_mesh.obj" />
+    <mesh name="TH02_A7_LOWERSHOULDER_R_collisions_LOWERSHOULDER_R_mesh" file="TH02_A7_LOWERSHOULDER_R_collisions_LOWERSHOULDER_R_mesh.obj" />
+    <mesh name="TH02_A7_UPPERARM_R_visuals_UPPERARM_R_mesh" file="TH02_A7_UPPERARM_R_visuals_UPPERARM_R_mesh.obj" />
+    <mesh name="TH02_A7_UPPERARM_R_collisions_UPPERARM_R_mesh" file="TH02_A7_UPPERARM_R_collisions_UPPERARM_R_mesh.obj" />
+    <mesh name="TH02_A7_ELBOW_R_visuals_ELBOW_R_mesh" file="TH02_A7_ELBOW_R_visuals_ELBOW_R_mesh.obj" />
+    <mesh name="TH02_A7_ELBOW_R_collisions_ELBOW_R_mesh" file="TH02_A7_ELBOW_R_collisions_ELBOW_R_mesh.obj" />
+    <mesh name="TH02_A7_FOREARM_R_visuals_FOREARM_R_mesh" file="TH02_A7_FOREARM_R_visuals_FOREARM_R_mesh.obj" />
+    <mesh name="TH02_A7_FOREARM_R_collisions_FOREARM_R_mesh" file="TH02_A7_FOREARM_R_collisions_FOREARM_R_mesh.obj" />
+    <mesh name="TH02_A7_UPPERWRIST_R_visuals_UPPERWRIST_R_mesh" file="TH02_A7_UPPERWRIST_R_visuals_UPPERWRIST_R_mesh.obj" />
+    <mesh name="TH02_A7_UPPERWRIST_R_collisions_UPPERWRIST_R_mesh" file="TH02_A7_UPPERWRIST_R_collisions_UPPERWRIST_R_mesh.obj" />
+    <mesh name="TH02_A7_LOWERWRIST_R_visuals_LOWERWRIST_R_mesh" file="TH02_A7_LOWERWRIST_R_visuals_LOWERWRIST_R_mesh.obj" />
+    <mesh name="TH02_A7_LOWERWRIST_R_collisions_LOWERWRIST_R_mesh" file="TH02_A7_LOWERWRIST_R_collisions_LOWERWRIST_R_mesh.obj" />
+  </asset>
+  <worldbody>
+    <light name="preview_light" pos="0 -2 4" dir="0 0 -1" directional="true" ambient="0.4 0.4 0.4" diffuse="0.8 0.8 0.8" />
+    <geom name="ground" type="plane" size="50 50 0.1" rgba="0.8 0.8 0.8 1" />
+    <body name="BASE_LINK" pos="0 0 1.25" quat="1 0 0 0">
+      <inertial mass="12.729530334472656" pos="-0.08171000332 7.400000322e-05 -0.01978999935" quat="0.987013042 0.001072644023 -0.1606358737 0.0004245568707" diaginertia="0.2675643563 0.3169027567 0.1631158441" />
+      <freejoint name="floating_base" />
+      <geom name="TH02_A7_BASE_LINK_visuals_BASE_LINK_mesh" type="mesh" mesh="TH02_A7_BASE_LINK_visuals_BASE_LINK_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+      <geom name="TH02_A7_BASE_LINK_collisions_BASE_LINK_mesh" type="mesh" mesh="TH02_A7_BASE_LINK_collisions_BASE_LINK_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+      <body name="NECK" pos="-0.06937365234 0 0.2308356911" quat="1 0 0 0">
+        <inertial mass="0.3404400050640106" pos="0 0.0001699999993 -0.004889999982" quat="0.9555721283 -0.00856826175 0.2696897686 -0.1186422408" diaginertia="0.0002127105545 0.0002777735644 0.0001495158358" />
+        <joint name="HEAD_YAW" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.599999886 1.599999886" />
+        <geom name="TH02_A7_NECK_visuals_NECK_mesh" type="mesh" mesh="TH02_A7_NECK_visuals_NECK_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+        <geom name="TH02_A7_NECK_collisions_NECK_mesh" type="mesh" mesh="TH02_A7_NECK_collisions_NECK_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+        <body name="HEAD" pos="0 0 0" quat="0.7071067691 0.7071067933 0 0">
+          <inertial mass="0.6736699938774109" pos="0.0009399999981 0.06310000271 -9.999999747e-06" quat="0.9560943842 0.01562955603 -0.2911398709 0.02961136587" diaginertia="0.004813980777 0.003164863214 0.004251156468" />
+          <joint name="HEAD_PITCH" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.599999886 1.599999886" />
+          <geom name="TH02_A7_HEAD_visuals_HEAD_mesh" type="mesh" mesh="TH02_A7_HEAD_visuals_HEAD_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+          <geom name="TH02_A7_HEAD_collisions_HEAD_mesh" type="mesh" mesh="TH02_A7_HEAD_collisions_HEAD_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+        </body>
+      </body>
+      <body name="HIP_L" pos="-0.1833779365 0.0625 -0.2883779407" quat="0.9238795042 0 0.3826835007 0">
+        <inertial mass="0.8326399922370911" pos="0.003980000038 -5.999999848e-05 0.006359999999" quat="1 0 0 0" diaginertia="0.001900000032 0.001240000012 0.0009399999981" />
+        <joint name="HIP_YAW_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.39999995 1.39999995" />
+        <geom name="TH02_A7_HIP_L_visuals_HIP_L_mesh" type="mesh" mesh="TH02_A7_HIP_L_visuals_HIP_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+        <geom name="TH02_A7_HIP_L_collisions_HIP_L_mesh" type="mesh" mesh="TH02_A7_HIP_L_collisions_HIP_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+        <body name="HIP_ABAD_L" pos="0.1409999952 0 1.032311769e-08" quat="0.4999999416 0.5000000361 -0.5000000047 -0.5000000176">
+          <inertial mass="2.818000078201294" pos="0.001979999943 0.001460000058 0.003949999809" quat="0.9999990463 0 -0.001385026961 0" diaginertia="0.01442005578 0.00791000016 0.007199944928" />
+          <joint name="HIP_ROLL_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.39999995 1.39999995" />
+          <geom name="TH02_A7_HIP_ABAD_L_visuals_HIP_ABAD_L_mesh" type="mesh" mesh="TH02_A7_HIP_ABAD_L_visuals_HIP_ABAD_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+          <geom name="TH02_A7_HIP_ABAD_L_collisions_HIP_ABAD_L_mesh" type="mesh" mesh="TH02_A7_HIP_ABAD_L_collisions_HIP_ABAD_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+          <body name="FEMUR_L" pos="-0.02899999917 2.150733036e-09 -3.976993984e-09" quat="0.6532814655 -0.2705980588 0.6532814959 -0.2705980499">
+            <inertial mass="3.75393009185791" pos="0.06111999974 0.001769999973 -0.02002000064" quat="0.9997755289 0.01457815431 -0.007784408052 -0.01325936243" diaginertia="0.01166311558 0.07030718774 0.07596969604" />
+            <joint name="HIP_PITCH_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.39999995 1.39999995" />
+            <geom name="TH02_A7_FEMUR_L_visuals_FEMUR_L_mesh" type="mesh" mesh="TH02_A7_FEMUR_L_visuals_FEMUR_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+            <geom name="TH02_A7_FEMUR_L_collisions_FEMUR_L_mesh" type="mesh" mesh="TH02_A7_FEMUR_L_collisions_FEMUR_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+            <body name="TIBIA_L" pos="0.3749998808 -5.960465357e-08 2.980231828e-08" quat="1 -6.127172922e-25 5.514537428e-24 1.102907335e-24">
+              <inertial mass="1.2771600484848022" pos="0.09678000212 0.006940000225 -5.999999848e-05" quat="0.9998785257 -0.002167761559 -0.0001907538535 -0.01543717459" diaginertia="0.0008886852302 0.02325131185 0.02318000421" />
+              <joint name="KNEE_PITCH_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-2.400000028 -0.09999999284" />
+              <geom name="TH02_A7_TIBIA_L_visuals_TIBIA_L_mesh" type="mesh" mesh="TH02_A7_TIBIA_L_visuals_TIBIA_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+              <geom name="TH02_A7_TIBIA_L_collisions_TIBIA_L_mesh" type="mesh" mesh="TH02_A7_TIBIA_L_collisions_TIBIA_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+              <body name="ANKLE_L" pos="0.3749998808 -5.960465359e-08 2.980231828e-08" quat="1 -6.127172922e-25 5.514537428e-24 1.102907335e-24">
+                <inertial mass="0.009999999776482582" pos="0 0 0" quat="1 0 0 0" diaginertia="0.001000000047 0.001000000047 0.001000000047" />
+                <joint name="ANKLE_PITCH_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-0.9999999451 1.499999918" />
+                <geom name="TH02_A7_ANKLE_L_visuals_ANKLE_L_mesh" type="mesh" mesh="TH02_A7_ANKLE_L_visuals_ANKLE_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                <geom name="TH02_A7_ANKLE_L_collisions_ANKLE_L_mesh" type="mesh" mesh="TH02_A7_ANKLE_L_collisions_ANKLE_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                <body name="FOOT_L" pos="0 0 0" quat="-0.7071067531 0.7071068093 -1.551045842e-08 7.170626117e-08">
+                  <inertial mass="0.41628000140190125" pos="0.03370000049 4.999999874e-05 0.0468400009" quat="0.9864487648 0.0008692836273 -0.1640140116 -0.004197638948" diaginertia="0.002841931768 0.002998011187 0.0004740567238" />
+                  <joint name="ANKLE_ROLL_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-0.3000000035 0.3000000035" />
+                  <geom name="TH02_A7_FOOT_L_visuals_FOOT_L_mesh" type="mesh" mesh="TH02_A7_FOOT_L_visuals_FOOT_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                  <geom name="TH02_A7_FOOT_L_collisions_FOOT_L_mesh" type="mesh" mesh="TH02_A7_FOOT_L_collisions_FOOT_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="HIP_R" pos="-0.1833779365 -0.0625 -0.2883779407" quat="0.9238795042 0 0.3826835007 0">
+        <inertial mass="0.8326399922370911" pos="0.003980000038 -5.999999848e-05 0.006359999999" quat="1 0 0 0" diaginertia="0.001900000032 0.001240000012 0.0009399999981" />
+        <joint name="HIP_YAW_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.39999995 1.39999995" />
+        <geom name="TH02_A7_HIP_R_visuals_HIP_R_mesh" type="mesh" mesh="TH02_A7_HIP_R_visuals_HIP_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+        <geom name="TH02_A7_HIP_R_collisions_HIP_R_mesh" type="mesh" mesh="TH02_A7_HIP_R_collisions_HIP_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+        <body name="HIP_ABAD_R" pos="0.1409999952 0 1.032311769e-08" quat="0.4999999416 0.5000000361 -0.5000000047 -0.5000000176">
+          <inertial mass="2.78794002532959" pos="-0.002000000095 0.001470000017 0.004040000029" quat="0.9999990463 0 0.001385026961 0" diaginertia="0.01442005578 0.00791000016 0.007199944928" />
+          <joint name="HIP_ROLL_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.39999995 1.39999995" />
+          <geom name="TH02_A7_HIP_ABAD_R_visuals_HIP_ABAD_R_mesh" type="mesh" mesh="TH02_A7_HIP_ABAD_R_visuals_HIP_ABAD_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+          <geom name="TH02_A7_HIP_ABAD_R_collisions_HIP_ABAD_R_mesh" type="mesh" mesh="TH02_A7_HIP_ABAD_R_collisions_HIP_ABAD_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+          <body name="FEMUR_R" pos="0.02899999917 -2.150733036e-09 3.976993956e-09" quat="0.6532814655 -0.2705980588 0.6532814959 -0.2705980499">
+            <inertial mass="3.7538399696350098" pos="0.06111000106 0.001739999978 0.02002000064" quat="0.9997755289 -0.014578389 0.007785620634 -0.01326161902" diaginertia="0.01166310627 0.07029718161 0.07595969737" />
+            <joint name="HIP_PITCH_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.39999995 1.39999995" />
+            <geom name="TH02_A7_FEMUR_R_visuals_FEMUR_R_mesh" type="mesh" mesh="TH02_A7_FEMUR_R_visuals_FEMUR_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+            <geom name="TH02_A7_FEMUR_R_collisions_FEMUR_R_mesh" type="mesh" mesh="TH02_A7_FEMUR_R_collisions_FEMUR_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+            <body name="TIBIA_R" pos="0.3749998808 -5.960465356e-08 2.980231825e-08" quat="1 -6.127172922e-25 5.514537428e-24 1.102907335e-24">
+              <inertial mass="1.2771600484848022" pos="0.09678000212 0.006940000225 -5.999999848e-05" quat="0.9998785257 -0.002167761559 -0.0001907538535 -0.01543717459" diaginertia="0.0008886852302 0.02325131185 0.02318000421" />
+              <joint name="KNEE_PITCH_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-2.400000028 -0.09999999284" />
+              <geom name="TH02_A7_TIBIA_R_visuals_TIBIA_R_mesh" type="mesh" mesh="TH02_A7_TIBIA_R_visuals_TIBIA_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+              <geom name="TH02_A7_TIBIA_R_collisions_TIBIA_R_mesh" type="mesh" mesh="TH02_A7_TIBIA_R_collisions_TIBIA_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+              <body name="ANKLE_R" pos="0.3749998808 -5.960465357e-08 2.980231825e-08" quat="1 -6.127172922e-25 5.514537428e-24 1.102907335e-24">
+                <inertial mass="0.009999999776482582" pos="0 0 0" quat="1 0 0 0" diaginertia="0.001000000047 0.001000000047 0.001000000047" />
+                <joint name="ANKLE_PITCH_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-0.9999999451 1.499999918" />
+                <geom name="TH02_A7_ANKLE_R_visuals_ANKLE_R_mesh" type="mesh" mesh="TH02_A7_ANKLE_R_visuals_ANKLE_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                <geom name="TH02_A7_ANKLE_R_collisions_ANKLE_R_mesh" type="mesh" mesh="TH02_A7_ANKLE_R_collisions_ANKLE_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                <body name="FOOT_R" pos="0 0 -1.387778781e-17" quat="-0.7071067531 0.7071068093 -1.551045842e-08 7.170626117e-08">
+                  <inertial mass="0.41628000140190125" pos="0.03370000049 4.999999874e-05 0.0468400009" quat="0.9864487648 0.0008692836273 -0.1640140116 -0.004197638948" diaginertia="0.002841931768 0.002998011187 0.0004740567238" />
+                  <joint name="ANKLE_ROLL_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-0.3000000035 0.3000000035" />
+                  <geom name="TH02_A7_FOOT_R_visuals_FOOT_R_mesh" type="mesh" mesh="TH02_A7_FOOT_R_visuals_FOOT_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                  <geom name="TH02_A7_FOOT_R_collisions_FOOT_R_mesh" type="mesh" mesh="TH02_A7_FOOT_R_collisions_FOOT_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="UPPERSHOULDER_L" pos="-0.06508460641 0.1567000002 0.1134748831" quat="0.7071067691 0.7071067933 0 0">
+        <inertial mass="0.4361099898815155" pos="0.00158000004 0.001230000053 0.006730000023" quat="0.9992036819 -0.03974309936 0.003117972054 -0.001674359199" diaginertia="0.000385933934 0.0003045460326 0.0002342860244" />
+        <joint name="SHOULDER_PITCH_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+        <geom name="TH02_A7_UPPERSHOULDER_L_visuals_UPPERSHOULDER_L_mesh" type="mesh" mesh="TH02_A7_UPPERSHOULDER_L_visuals_UPPERSHOULDER_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+        <geom name="TH02_A7_UPPERSHOULDER_L_collisions_UPPERSHOULDER_L_mesh" type="mesh" mesh="TH02_A7_UPPERSHOULDER_L_collisions_UPPERSHOULDER_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+        <body name="LOWERSHOULDER_L" pos="0 0 0" quat="0.7071067671 1.599628202e-08 0.7071067952 -1.210161724e-08">
+          <inertial mass="0.35798001289367676" pos="0.05350000039 5.999999848e-05 -1.999999949e-05" quat="0.999999702 -0.0001089742655 -0.0001273220114 -0.0007922292571" diaginertia="0.0002609973017 0.001315002795 0.001242000028" />
+          <joint name="SHOULDER_ROLL_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.599999886 1.599999886" />
+          <geom name="TH02_A7_LOWERSHOULDER_L_visuals_LOWERSHOULDER_L_mesh" type="mesh" mesh="TH02_A7_LOWERSHOULDER_L_visuals_LOWERSHOULDER_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+          <geom name="TH02_A7_LOWERSHOULDER_L_collisions_LOWERSHOULDER_L_mesh" type="mesh" mesh="TH02_A7_LOWERSHOULDER_L_collisions_LOWERSHOULDER_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+          <body name="UPPERARM_L" pos="0 1.387778781e-17 0" quat="4.019951567e-08 0.7071067671 -1.210161732e-08 0.7071067952">
+            <inertial mass="0.5154399871826172" pos="-0.001520000049 0.01042000018 0.197300002" quat="0.994764626 0.02764569968 0.006841240916 -0.09814366698" diaginertia="0.02167646773 0.02157123573 0.0002969817724" />
+            <joint name="SHOULDER_YAW_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+            <geom name="TH02_A7_UPPERARM_L_visuals_UPPERARM_L_mesh" type="mesh" mesh="TH02_A7_UPPERARM_L_visuals_UPPERARM_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+            <geom name="TH02_A7_UPPERARM_L_collisions_UPPERARM_L_mesh" type="mesh" mesh="TH02_A7_UPPERARM_L_collisions_UPPERARM_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+            <body name="ELBOW_L" pos="0 0.01500000035 0.2249499714" quat="-1.174687377e-07 0.7071067601 8.971809328e-09 0.7071068023">
+              <inertial mass="0.3785400092601776" pos="0.05386999995 0.01441000029 -9.999999747e-06" quat="0.9913797975 0.0004295549588 -0.0003361297713 -0.1310181022" diaginertia="0.0002859342785 0.001513512339 0.001431848388" />
+              <joint name="ELBOW_PITCH_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+              <geom name="TH02_A7_ELBOW_L_visuals_ELBOW_L_mesh" type="mesh" mesh="TH02_A7_ELBOW_L_visuals_ELBOW_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+              <geom name="TH02_A7_ELBOW_L_collisions_ELBOW_L_mesh" type="mesh" mesh="TH02_A7_ELBOW_L_collisions_ELBOW_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+              <body name="FOREARM_L" pos="0.1549499649 0.01499999703 -2.324879672e-08" quat="8.990615739e-05 0.7071067544 -8.983932684e-05 0.7071067966">
+                <inertial mass="0.47694000601768494" pos="0.001640000031 1.999999949e-05 -0.01406999957" quat="0.9999821782 -0.001099301269 0.0056054499 0.001737618586" diaginertia="0.000684373721 0.0006008106866 0.0002650176757" />
+                <joint name="ELBOW_YAW_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+                <geom name="TH02_A7_FOREARM_L_visuals_FOREARM_L_mesh" type="mesh" mesh="TH02_A7_FOREARM_L_visuals_FOREARM_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                <geom name="TH02_A7_FOREARM_L_collisions_FOREARM_L_mesh" type="mesh" mesh="TH02_A7_FOREARM_L_collisions_FOREARM_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                <body name="UPPERWRIST_L" pos="1.387778781e-17 0 0" quat="-3.825168251e-08 0.7071067971 3.883490934e-08 0.7071067652">
+                  <inertial mass="0.37003999948501587" pos="0.05463000014 0.0001300000004 7.000000187e-05" quat="0.9999979734 -0.0003343756543 0.001005057711 -0.001703779912" diaginertia="0.0002771415748 0.001412668149 0.001337479218" />
+                  <joint name="WRIST_PITCH_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+                  <geom name="TH02_A7_UPPERWRIST_L_visuals_UPPERWRIST_L_mesh" type="mesh" mesh="TH02_A7_UPPERWRIST_L_visuals_UPPERWRIST_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                  <geom name="TH02_A7_UPPERWRIST_L_collisions_UPPERWRIST_L_mesh" type="mesh" mesh="TH02_A7_UPPERWRIST_L_collisions_UPPERWRIST_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                  <body name="LOWERWRIST_L" pos="-1.110223025e-16 0 0" quat="-6.453695838e-09 0.7071067822 -5.870461357e-09 0.7071067801">
+                    <inertial mass="0.41999998688697815" pos="0 -2.369999947e-06 0.0001082399976" quat="1 0 0 0" diaginertia="0.001000000047 0.001000000047 0.001000000047" />
+                    <joint name="WRIST_YAW_L" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+                    <geom name="TH02_A7_LOWERWRIST_L_visuals_LOWERWRIST_L_mesh" type="mesh" mesh="TH02_A7_LOWERWRIST_L_visuals_LOWERWRIST_L_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                    <geom name="TH02_A7_LOWERWRIST_L_collisions_LOWERWRIST_L_mesh" type="mesh" mesh="TH02_A7_LOWERWRIST_L_collisions_LOWERWRIST_L_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="UPPERSHOULDER_R" pos="-0.06508460641 -0.1567000002 0.1134748831" quat="0.7071067691 0.7071067933 0 0">
+        <inertial mass="0.4361099898815155" pos="0.00158000004 0.001210000017 -0.006740000099" quat="0.9992026091 0.0397775732 -0.003244925058 -0.001243676641" diaginertia="0.0003859340213 0.0003045756312 0.0002342563675" />
+        <joint name="SHOULDER_PITCH_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+        <geom name="TH02_A7_UPPERSHOULDER_R_visuals_UPPERSHOULDER_R_mesh" type="mesh" mesh="TH02_A7_UPPERSHOULDER_R_visuals_UPPERSHOULDER_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+        <geom name="TH02_A7_UPPERSHOULDER_R_collisions_UPPERSHOULDER_R_mesh" type="mesh" mesh="TH02_A7_UPPERSHOULDER_R_collisions_UPPERSHOULDER_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+        <body name="LOWERSHOULDER_R" pos="0 0 0" quat="-1.947334629e-09 0.7071067671 5.424846908e-08 0.7071067952">
+          <inertial mass="0.35798001289367676" pos="0.05350000039 -5.999999848e-05 1.999999949e-05" quat="0.999999702 -0.0001089742655 0.0001273220114 0.0007922292571" diaginertia="0.0002609973017 0.001315002795 0.001242000028" />
+          <joint name="SHOULDER_ROLL_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-1.599999886 1.599999886" />
+          <geom name="TH02_A7_LOWERSHOULDER_R_visuals_LOWERSHOULDER_R_mesh" type="mesh" mesh="TH02_A7_LOWERSHOULDER_R_visuals_LOWERSHOULDER_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+          <geom name="TH02_A7_LOWERSHOULDER_R_collisions_LOWERSHOULDER_R_mesh" type="mesh" mesh="TH02_A7_LOWERSHOULDER_R_collisions_LOWERSHOULDER_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+          <body name="UPPERARM_R" pos="2.775557562e-17 -1.387778781e-17 0" quat="-8.74596314e-08 0.7071067671 8.405078563e-08 0.7071067952">
+            <inertial mass="0.5154399871826172" pos="-0.001520000049 -0.01040000003 0.197300002" quat="0.9947711229 -0.02759450488 0.006834667176 0.0980932489" diaginertia="0.0216773469 0.02157216147 0.0002969496418" />
+            <joint name="SHOULDER_YAW_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+            <geom name="TH02_A7_UPPERARM_R_visuals_UPPERARM_R_mesh" type="mesh" mesh="TH02_A7_UPPERARM_R_visuals_UPPERARM_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+            <geom name="TH02_A7_UPPERARM_R_collisions_UPPERARM_R_mesh" type="mesh" mesh="TH02_A7_UPPERARM_R_collisions_UPPERARM_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+            <body name="ELBOW_R" pos="-1.264406857e-09 -0.01499999223 0.2249499739" quat="5.936172605e-08 0.707106739 8.405079128e-08 0.7071068233">
+              <inertial mass="0.37852999567985535" pos="0.05386999995 -0.01441000029 9.999999747e-06" quat="0.991378963 -0.001796611352 -0.0003735513892 0.1310132742" diaginertia="0.0002859222586 0.001513439696 0.001431768993" />
+              <joint name="ELBOW_PITCH_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+              <geom name="TH02_A7_ELBOW_R_visuals_ELBOW_R_mesh" type="mesh" mesh="TH02_A7_ELBOW_R_visuals_ELBOW_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+              <geom name="TH02_A7_ELBOW_R_collisions_ELBOW_R_mesh" type="mesh" mesh="TH02_A7_ELBOW_R_collisions_ELBOW_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+              <body name="FOREARM_R" pos="0.1549500227 -0.0150000155 -1.699327758e-08" quat="-2.083733198e-07 0.7071067688 1.734577273e-07 0.7071067935">
+                <inertial mass="0.47694000601768494" pos="-0.001640000031 9.999999747e-06 -0.01406999957" quat="0.9999834299 -0.0001856860472 -0.005604356062 -0.001296312781" diaginertia="0.0006843742449 0.0006008123746 0.0002650182287" />
+                <joint name="ELBOW_YAW_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+                <geom name="TH02_A7_FOREARM_R_visuals_FOREARM_R_mesh" type="mesh" mesh="TH02_A7_FOREARM_R_visuals_FOREARM_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                <geom name="TH02_A7_FOREARM_R_collisions_FOREARM_R_mesh" type="mesh" mesh="TH02_A7_FOREARM_R_collisions_FOREARM_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                <body name="UPPERWRIST_R" pos="-1.387778781e-17 0 0" quat="1.662264464e-07 0.7071067267 1.313108869e-07 0.7071068357">
+                  <inertial mass="0.37003999948501587" pos="0.05463000014 -0.0001300000004 9.000000136e-05" quat="0.9999977946 0.0003075142449 0.001184191788 0.001703754649" diaginertia="0.0002771398867 0.001412668149 0.001337482012" />
+                  <joint name="WRIST_PITCH_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+                  <geom name="TH02_A7_UPPERWRIST_R_visuals_UPPERWRIST_R_mesh" type="mesh" mesh="TH02_A7_UPPERWRIST_R_visuals_UPPERWRIST_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                  <geom name="TH02_A7_UPPERWRIST_R_collisions_UPPERWRIST_R_mesh" type="mesh" mesh="TH02_A7_UPPERWRIST_R_collisions_UPPERWRIST_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                  <body name="LOWERWRIST_R" pos="0 0 1.387778781e-17" quat="-3.15238024e-07 0.7071067565 2.207177974e-07 0.7071068059">
+                    <inertial mass="0.41999998688697815" pos="0 2.420000101e-06 0.0001082399976" quat="1 0 0 0" diaginertia="0.001000000047 0.001000000047 0.001000000047" />
+                    <joint name="WRIST_YAW_R" type="hinge" pos="0 0 0" axis="0 0 1" range="-3.141599844 3.141599844" />
+                    <geom name="TH02_A7_LOWERWRIST_R_visuals_LOWERWRIST_R_mesh" type="mesh" mesh="TH02_A7_LOWERWRIST_R_visuals_LOWERWRIST_R_mesh" density="0" contype="0" conaffinity="0" group="2" rgba="0.5 0.55 0.6 1" />
+                    <geom name="TH02_A7_LOWERWRIST_R_collisions_LOWERWRIST_R_mesh" type="mesh" mesh="TH02_A7_LOWERWRIST_R_collisions_LOWERWRIST_R_mesh" density="0" contype="1" conaffinity="1" group="3" rgba="0.5 0.55 0.6 1" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="HEAD_YAW" joint="HEAD_YAW" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="HEAD_PITCH" joint="HEAD_PITCH" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="HIP_YAW_L" joint="HIP_YAW_L" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="HIP_ROLL_L" joint="HIP_ROLL_L" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="HIP_PITCH_L" joint="HIP_PITCH_L" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="KNEE_PITCH_L" joint="KNEE_PITCH_L" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="ANKLE_PITCH_L" joint="ANKLE_PITCH_L" ctrllimited="true" ctrlrange="-35 35" />
+    <motor name="ANKLE_ROLL_L" joint="ANKLE_ROLL_L" ctrllimited="true" ctrlrange="-35 35" />
+    <motor name="HIP_YAW_R" joint="HIP_YAW_R" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="HIP_ROLL_R" joint="HIP_ROLL_R" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="HIP_PITCH_R" joint="HIP_PITCH_R" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="KNEE_PITCH_R" joint="KNEE_PITCH_R" ctrllimited="true" ctrlrange="-150 150" />
+    <motor name="ANKLE_PITCH_R" joint="ANKLE_PITCH_R" ctrllimited="true" ctrlrange="-35 35" />
+    <motor name="ANKLE_ROLL_R" joint="ANKLE_ROLL_R" ctrllimited="true" ctrlrange="-35 35" />
+    <motor name="SHOULDER_PITCH_L" joint="SHOULDER_PITCH_L" ctrllimited="true" ctrlrange="-50 50" />
+    <motor name="SHOULDER_ROLL_L" joint="SHOULDER_ROLL_L" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="SHOULDER_YAW_L" joint="SHOULDER_YAW_L" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="ELBOW_PITCH_L" joint="ELBOW_PITCH_L" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="ELBOW_YAW_L" joint="ELBOW_YAW_L" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="WRIST_PITCH_L" joint="WRIST_PITCH_L" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="WRIST_YAW_L" joint="WRIST_YAW_L" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="SHOULDER_PITCH_R" joint="SHOULDER_PITCH_R" ctrllimited="true" ctrlrange="-50 50" />
+    <motor name="SHOULDER_ROLL_R" joint="SHOULDER_ROLL_R" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="SHOULDER_YAW_R" joint="SHOULDER_YAW_R" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="ELBOW_PITCH_R" joint="ELBOW_PITCH_R" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="ELBOW_YAW_R" joint="ELBOW_YAW_R" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="WRIST_PITCH_R" joint="WRIST_PITCH_R" ctrllimited="true" ctrlrange="-28 28" />
+    <motor name="WRIST_YAW_R" joint="WRIST_YAW_R" ctrllimited="true" ctrlrange="-28 28" />
+  </actuator>
+</mujoco>

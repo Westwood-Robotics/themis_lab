@@ -1,0 +1,352 @@
+{
+  "source_url": "https://docs.westwoodrobotics.io/zh/bear/product-manual.html",
+  "source_sha256": "d3983c5ee4510069c7ba9019c04f3dc78d3f641527e4560dddf0adc978f43a58",
+  "cooling": "air; no liquid cooling credits",
+  "rating_condition": "room temperature; maximum continuous temperature rise 55 C",
+  "applicability": "family inferred from current robot Kt, gear ratio and reflected inertia; physical nameplates not read",
+  "rms_proxy_time_constant_s": 15.0,
+  "rms_proxy_note": "engineering reward time scale, not identified thermal time constant",
+  "target_rated_fraction": 0.8,
+  "products": {
+    "KB02": {
+      "rated_Nm": 2.1,
+      "peak_1p5s_Nm": 10.5,
+      "peak_15s_Nm": 3.5,
+      "Kt_Nm_A": 0.35
+    },
+    "KBMB02": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17
+    },
+    "PB02": {
+      "rated_Nm": 11.8,
+      "peak_1p5s_Nm": 33.5,
+      "peak_15s_Nm": 13.5,
+      "Kt_Nm_A": 0.67
+    },
+    "TB01": {
+      "rated_Nm": 53.0,
+      "peak_1p5s_Nm": 130.0,
+      "peak_15s_Nm": 52.5,
+      "Kt_Nm_A": 2.61
+    },
+    "CB01": {
+      "rated_Nm": 145.0,
+      "peak_1p5s_Nm": 350.0,
+      "peak_15s_Nm": 180.0,
+      "Kt_Nm_A": 2.86
+    }
+  },
+  "motors": {
+    "HIP_YAW_R": {
+      "rated_Nm": 53.0,
+      "peak_1p5s_Nm": 130.0,
+      "peak_15s_Nm": 52.5,
+      "Kt_Nm_A": 2.61,
+      "product": "TB01",
+      "motor_id": 1,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HIP_ROLL_R": {
+      "rated_Nm": 53.0,
+      "peak_1p5s_Nm": 130.0,
+      "peak_15s_Nm": 52.5,
+      "Kt_Nm_A": 2.61,
+      "product": "TB01",
+      "motor_id": 2,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HIP_PITCH_R": {
+      "rated_Nm": 145.0,
+      "peak_1p5s_Nm": 350.0,
+      "peak_15s_Nm": 180.0,
+      "Kt_Nm_A": 2.86,
+      "product": "CB01",
+      "motor_id": 3,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "KNEE_PITCH_R": {
+      "rated_Nm": 145.0,
+      "peak_1p5s_Nm": 350.0,
+      "peak_15s_Nm": 180.0,
+      "Kt_Nm_A": 2.86,
+      "product": "CB01",
+      "motor_id": 4,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "ANKLE_IN_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 5,
+      "mapping": "nonlinear_ankle",
+      "ankle_side": "R",
+      "ankle_motor_index": 0
+    },
+    "ANKLE_OUT_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 6,
+      "mapping": "nonlinear_ankle",
+      "ankle_side": "R",
+      "ankle_motor_index": 1
+    },
+    "SHOULDER_PITCH_R": {
+      "rated_Nm": 11.8,
+      "peak_1p5s_Nm": 33.5,
+      "peak_15s_Nm": 13.5,
+      "Kt_Nm_A": 0.67,
+      "product": "PB02",
+      "motor_id": 13,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "SHOULDER_ROLL_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 14,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "SHOULDER_YAW_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 15,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "ELBOW_PITCH_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 16,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "ELBOW_YAW_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 17,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "WRIST_PITCH_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 18,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "WRIST_YAW_R": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 19,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HIP_YAW_L": {
+      "rated_Nm": 53.0,
+      "peak_1p5s_Nm": 130.0,
+      "peak_15s_Nm": 52.5,
+      "Kt_Nm_A": 2.61,
+      "product": "TB01",
+      "motor_id": 7,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HIP_ROLL_L": {
+      "rated_Nm": 53.0,
+      "peak_1p5s_Nm": 130.0,
+      "peak_15s_Nm": 52.5,
+      "Kt_Nm_A": 2.61,
+      "product": "TB01",
+      "motor_id": 8,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HIP_PITCH_L": {
+      "rated_Nm": 145.0,
+      "peak_1p5s_Nm": 350.0,
+      "peak_15s_Nm": 180.0,
+      "Kt_Nm_A": 2.86,
+      "product": "CB01",
+      "motor_id": 9,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "KNEE_PITCH_L": {
+      "rated_Nm": 145.0,
+      "peak_1p5s_Nm": 350.0,
+      "peak_15s_Nm": 180.0,
+      "Kt_Nm_A": 2.86,
+      "product": "CB01",
+      "motor_id": 10,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "ANKLE_IN_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 11,
+      "mapping": "nonlinear_ankle",
+      "ankle_side": "L",
+      "ankle_motor_index": 0
+    },
+    "ANKLE_OUT_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 12,
+      "mapping": "nonlinear_ankle",
+      "ankle_side": "L",
+      "ankle_motor_index": 1
+    },
+    "SHOULDER_PITCH_L": {
+      "rated_Nm": 11.8,
+      "peak_1p5s_Nm": 33.5,
+      "peak_15s_Nm": 13.5,
+      "Kt_Nm_A": 0.67,
+      "product": "PB02",
+      "motor_id": 20,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "SHOULDER_ROLL_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 21,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "SHOULDER_YAW_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 22,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "ELBOW_PITCH_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 23,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "ELBOW_YAW_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 24,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "WRIST_PITCH_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 25,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "WRIST_YAW_L": {
+      "rated_Nm": 6.0,
+      "peak_1p5s_Nm": 35.0,
+      "peak_15s_Nm": 11.67,
+      "Kt_Nm_A": 1.17,
+      "product": "KBMB02",
+      "motor_id": 26,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HEAD_YAW": {
+      "rated_Nm": 2.1,
+      "peak_1p5s_Nm": 10.5,
+      "peak_15s_Nm": 3.5,
+      "Kt_Nm_A": 0.35,
+      "product": "KB02",
+      "motor_id": 27,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    },
+    "HEAD_PITCH": {
+      "rated_Nm": 2.1,
+      "peak_1p5s_Nm": 10.5,
+      "peak_15s_Nm": 3.5,
+      "Kt_Nm_A": 0.35,
+      "product": "KB02",
+      "motor_id": 28,
+      "mapping": "joint_1_to_1_magnitude",
+      "ankle_side": null,
+      "ankle_motor_index": null
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "policy_path": "policies/policy.onnx",
+  "max_command": [
+    0.6,
+    0.3,
+    0.4
+  ],
+  "command_timeout_s": 0.5,
+  "gamepad_arming_timeout_s": 20.0,
+  "notes": "Select a separately reviewed policy and hardware configuration before use.",
+  "name": "test",
+  "gain_scale": 1.0,
+  "handoff_support_fraction": 0.0,
+  "stale_timeout_s": 0.1,
+  "max_tilt_deg": 25.0,
+  "max_tracking_error_rad": 2.3,
+  "max_ankle_pitch_error_rad": 2.3,
+  "command_accel_limits": [
+    0.8,
+    0.6,
+    1.2
+  ],
+  "max_target_rate_rad_s": 25.0,
+  "knee_target_margin_rad": 0.05,
+  "knee_fault_position_rad": 0.1,
+  "normal_stop": "hold",
+  "fault_stop": "damp",
+  "imu_pitch_offset_deg": 0.75,
+  "imu_zero_stand_only": false,
+  "arm_prepare_rate_rad_s": 0.3,
+  "takeover_target_blend_s": 0.4,
+  "hold_torque_bridge_s": 0.2,
+  "ankle_motor_kp_A_per_rad": 20.0,
+  "ankle_motor_kd_A_s_per_rad": 2.5
+}

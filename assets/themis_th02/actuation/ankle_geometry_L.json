@@ -1,0 +1,48 @@
+{
+  "scope": "provisional CPU geometric hypothesis; no simulation, training, upload or robot",
+  "grid_sha256": "4faf7eecb785309e3b28055d64dad5e1773693e1c693923c7b2361caa7b07d71",
+  "assumptions": {
+    "rod_m": 0.29,
+    "upper_and_lower_crank_radius_m": 0.0575,
+    "attachment_spacing_m": 0.059,
+    "motor_axis": "y",
+    "note": "Dimension semantics, attachment axes and left/right variants NOT established by screenshot"
+  },
+  "sample_train": 1200,
+  "sample_test": 1200,
+  "motors": [
+    {
+      "motor": 0,
+      "sign_pitch": -1,
+      "sign_roll": -1,
+      "attachment_side": 1,
+      "parameters": [
+        -0.33161255797107386,
+        -0.3316125575123294,
+        0.007999999386291357,
+        0.02949999928521932,
+        0.2898896341622183
+      ],
+      "holdout_rms_mm": 2.3093966415714497e-08,
+      "holdout_p95_abs_mm": 3.3164304635846434e-08,
+      "train_rms_mm": 2.022402800216987e-08
+    },
+    {
+      "motor": 1,
+      "sign_pitch": 1,
+      "sign_roll": -1,
+      "attachment_side": -1,
+      "parameters": [
+        -2.8099800990097297,
+        3.4732052074780753,
+        -0.007999992523910314,
+        -0.02949999579531496,
+        0.2898896343437678
+      ],
+      "holdout_rms_mm": 2.185672420070975e-08,
+      "holdout_p95_abs_mm": 2.769315055051179e-08,
+      "train_rms_mm": 2.1196204699480012e-08
+    }
+  ],
+  "conclusion": "Diagnostic only: length residual is not proof of correct geometry, motor angle accuracy, or valid outside-domain force."
+}

@@ -1,0 +1,8 @@
+# Install PyTorch first (CPU is enough); the ankle adapter uses torch.
+numpy==1.26.0
+mujoco==3.3.2
+onnxruntime==1.20.1
+matplotlib==3.10.3
+PyYAML==6.0.2
+pygame==2.6.1
+# Optional video recording: python -m pip install opencv-python==4.11.0.86

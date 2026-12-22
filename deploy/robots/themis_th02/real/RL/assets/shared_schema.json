@@ -1,0 +1,1092 @@
+{
+ "source_sha256": "ff6a888d99a95b110a59f8fe5ce4eb149103c639d18e9ec12aeded496e181ced",
+ "dtype": "float64",
+ "segments": {
+  "THREAD_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "simulation",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_right_leg",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_left_leg",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_right_arm",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_left_arm",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_head",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "fts_right_hand",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "fts_left_hand",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "sense",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "estimation",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "control",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "locomotion_manager",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "locomotion_planner",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "manipulation",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "command",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "posture",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "battery",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "auxiliary",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "warning",
+    "shape": [
+     1
+    ],
+    "count": 1
+   }
+  ],
+  "GAMEPAD_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "U",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "D",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "L",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "R",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "A",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "B",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "X",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "Y",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LZ",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LS",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LS2",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LSP",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LSM",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RZ",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RS",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RS2",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RSP",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RSM",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "ST",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "BK",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "ALT",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "FN",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LX",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LY",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RX",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RY",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "LSZ",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "RSZ",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "STAND",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "WALK",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "NAVIGATION",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "MANIPULATION",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "APF",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "UPDATE",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "connection",
+    "shape": [
+     1
+    ],
+    "count": 1
+   }
+  ],
+  "SENSE_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "imu_acceleration",
+    "shape": [
+     3
+    ],
+    "count": 3
+   },
+   {
+    "name": "imu_angular_rate",
+    "shape": [
+     3
+    ],
+    "count": 3
+   },
+   {
+    "name": "imu_euler_angles",
+    "shape": [
+     3
+    ],
+    "count": 3
+   },
+   {
+    "name": "imu_rotation_matrix",
+    "shape": [
+     3,
+     3
+    ],
+    "count": 9
+   },
+   {
+    "name": "foot_contact_state",
+    "shape": [
+     2,
+     3
+    ],
+    "count": 6
+   }
+  ],
+  "RIGHT_LEG_BEAR_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_positions",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_velocities",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_currents",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_temperatures",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_voltages",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_errors",
+    "shape": [
+     6
+    ],
+    "count": 6
+   }
+  ],
+  "RIGHT_LEG_JOINT_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "joint_positions",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "joint_velocities",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "joint_torques",
+    "shape": [
+     6
+    ],
+    "count": 6
+   }
+  ],
+  "RIGHT_LEG_JOINT_COMMAND": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "goal_joint_positions",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "goal_joint_velocities",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "goal_joint_torques",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_enable_statuses",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_operating_modes",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_proportional_gains",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_derivative_gains",
+    "shape": [
+     6
+    ],
+    "count": 6
+   }
+  ],
+  "LEFT_LEG_BEAR_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_positions",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_velocities",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_currents",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_temperatures",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_voltages",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_errors",
+    "shape": [
+     6
+    ],
+    "count": 6
+   }
+  ],
+  "LEFT_LEG_JOINT_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "joint_positions",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "joint_velocities",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "joint_torques",
+    "shape": [
+     6
+    ],
+    "count": 6
+   }
+  ],
+  "LEFT_LEG_JOINT_COMMAND": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "goal_joint_positions",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "goal_joint_velocities",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "goal_joint_torques",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_enable_statuses",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_operating_modes",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_proportional_gains",
+    "shape": [
+     6
+    ],
+    "count": 6
+   },
+   {
+    "name": "bear_derivative_gains",
+    "shape": [
+     6
+    ],
+    "count": 6
+   }
+  ],
+  "RIGHT_ARM_BEAR_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_positions",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_velocities",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_currents",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_temperatures",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_voltages",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_errors",
+    "shape": [
+     7
+    ],
+    "count": 7
+   }
+  ],
+  "RIGHT_ARM_JOINT_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "joint_positions",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "joint_velocities",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "joint_torques",
+    "shape": [
+     7
+    ],
+    "count": 7
+   }
+  ],
+  "RIGHT_ARM_JOINT_COMMAND": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "goal_joint_positions",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "goal_joint_velocities",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "goal_joint_torques",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_enable_statuses",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_operating_modes",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_proportional_gains",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_derivative_gains",
+    "shape": [
+     7
+    ],
+    "count": 7
+   }
+  ],
+  "LEFT_ARM_BEAR_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "bear_positions",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_velocities",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_currents",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_temperatures",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_voltages",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_errors",
+    "shape": [
+     7
+    ],
+    "count": 7
+   }
+  ],
+  "LEFT_ARM_JOINT_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "joint_positions",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "joint_velocities",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "joint_torques",
+    "shape": [
+     7
+    ],
+    "count": 7
+   }
+  ],
+  "LEFT_ARM_JOINT_COMMAND": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "goal_joint_positions",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "goal_joint_velocities",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "goal_joint_torques",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_enable_statuses",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_operating_modes",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_proportional_gains",
+    "shape": [
+     7
+    ],
+    "count": 7
+   },
+   {
+    "name": "bear_derivative_gains",
+    "shape": [
+     7
+    ],
+    "count": 7
+   }
+  ],
+  "HEAD_JOINT_STATE": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "joint_positions",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "joint_velocities",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "joint_torques",
+    "shape": [
+     2
+    ],
+    "count": 2
+   }
+  ],
+  "HEAD_JOINT_COMMAND": [
+   {
+    "name": "timestamp",
+    "shape": [
+     1
+    ],
+    "count": 1
+   },
+   {
+    "name": "goal_joint_positions",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "goal_joint_velocities",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "goal_joint_torques",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "bear_enable_statuses",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "bear_operating_modes",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "bear_proportional_gains",
+    "shape": [
+     2
+    ],
+    "count": 2
+   },
+   {
+    "name": "bear_derivative_gains",
+    "shape": [
+     2
+    ],
+    "count": 2
+   }
+  ]
+ }
+}

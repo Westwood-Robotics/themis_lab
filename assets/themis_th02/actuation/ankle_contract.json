@@ -1,0 +1,33 @@
+{
+  "ankle_limits_rad": {
+    "pitch": [
+      -0.6,
+      0.8
+    ],
+    "roll": [
+      -0.32,
+      0.32
+    ]
+  },
+  "ankle_motor": {
+    "kp_A_per_rad": 41.45944889516431,
+    "kd_A_per_rad_s": 4.145944889516431,
+    "torque_constant_Nm_per_A": 1.206,
+    "current_limit_A": 30.0,
+    "position_limit_rad": 1.5,
+    "velocity_limit_rad_s": 8.0,
+    "gain_randomization": [
+      0.8,
+      1.2
+    ],
+    "mapping_paths": {
+      "L": "ankle_mapping_L.npz",
+      "R": "ankle_mapping_R.npz"
+    },
+    "mapping_sha256": {
+      "L": "69bc38c649d7a20e9b2360184b008f2de89a8828b0d14a4d9505aa4a1c1b2cbc",
+      "R": "daf09cf846cbe395a5d9a9985bb2a1ef05ac775556df0ab5eab55659cc231a61"
+    },
+    "invalid_state_response": "Reject deployment command; simulator uses bounded motor damping and raises termination flag."
+  }
+}
